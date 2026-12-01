@@ -189,9 +189,3 @@ A complete Postman collection is included to test all API endpoints easily.
 3. Send the **Login** request first to automatically set your JWT `{{token}}` variable for subsequent requests.
 
 
-Variables required (see `.env.example`):
-- `PORT`
-- `DATABASE_URL`
-- `JWT_SECRET`
-- `CLIENT_URL`
-
